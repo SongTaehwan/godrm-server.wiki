@@ -11,4 +11,4 @@
 - Typescript
 - NestJS
 - MongoDB
-
+- Serverless framework
